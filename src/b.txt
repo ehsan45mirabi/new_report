@@ -1,2 +1,0 @@
-this is first line of b
-this is second line of b
